@@ -1,1 +1,3 @@
-# Welcome to the JavaStudy wiki!
+```java 
+System.out.println("Hello World);
+```
